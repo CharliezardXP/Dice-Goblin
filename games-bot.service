@@ -1,0 +1,14 @@
+[Unit]
+Description=Dice Goblin bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=vexa
+WorkingDirectory=/home/vexa/games-bot
+ExecStart=/home/vexa/games-bot/venv/bin/python bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
