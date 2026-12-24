@@ -1,0 +1,32 @@
+# Privacy Policy: Dice Goblin
+
+Last updated: 24 December 2026 · Team Vexa
+
+## Short version
+
+Dice Goblin doesn't save any data about you. It answers your command and forgets it right away. Team Vexa runs Dice Goblin.
+
+## What happens when you use a command
+
+When you use a command like `/roast` or `/8ball`, Discord sends Dice Goblin what it needs to answer:
+
+- the command and what you typed with it
+- your username, or the username of the person you're roasting
+- the server and channel you used it in
+
+Dice Goblin uses this once to post its answer. Then it's gone. Nothing is written to a database, file or log.
+
+Dice Goblin never reads your normal messages, direct messages or voice channels.
+
+## Where it runs and who can see what
+
+- Dice Goblin runs on a Raspberry Pi, a small home server in the Netherlands.
+- Its answers are normal Discord messages. Everyone in that channel can see them, just like any other message.
+- Nothing is shared with other companies, sold or used for ads.
+
+## Your rights, changes and contact
+
+- Dice Goblin keeps no data about you, so there's nothing to show, fix or delete. You can still ask, and you'll get an answer within one month.
+- Not happy with the answer? You can file a complaint with the Dutch privacy authority, the [Autoriteit Persoonsgegevens](https://www.autoriteitpersoonsgegevens.nl).
+- This policy can change. The date at the top shows the latest version. Big changes get posted in #announcements on the Vexa's Lab Discord server.
+- Questions: email [teamvexa@proton.me](mailto:teamvexa@proton.me), or send Vexa a message on Discord.
